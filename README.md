@@ -1,25 +1,26 @@
 # Fieldnotes
 
-**A Hugo theme for a personal site: posts and notes, trips with maps and photo galleries, maths and code.**
+**A Hugo theme for a personal site: photo galleries, trips on a topographic map, posts with maths and code.**
 
-Graph paper and taped cards, or one of five other looks. Write Markdown; Hugo turns it into a fast site with no
-server, no database and no build step of its own.
+Put your photos in a folder and they become a gallery with a full-screen viewer. Add the route of a trip and it's
+drawn on the map, day by day. Pick a look, from graph paper and taped cards to a newspaper or a terminal, and a
+colour scheme, light or dark. Write Markdown; Hugo turns it into a fast site with no server and no database.
 
-[**Demo**](https://fieldnotes.maxfettinger.com/) · [**Docs**](https://fieldnotes.maxfettinger.com/docs/) ·
+[**Demo**](https://fieldnotes.maxfettinger.com/), [**Docs**](https://fieldnotes.maxfettinger.com/docs/),
 [Getting started](https://fieldnotes.maxfettinger.com/docs/guide/getting-started/)
 
-![Fieldnotes: a home page on graph paper with a taped photo and a card, a trip page with a topographic map of the route, and the photo viewer on a phone showing a portrait photo](https://raw.githubusercontent.com/maxfettinger/fieldnotes/main/images/screenshot.png)
+![Fieldnotes: a hiking route drawn day by day on a topographic map, a row of trip photos, and the photo viewer showing a hut at sunset with its caption](https://raw.githubusercontent.com/maxfettinger/fieldnotes/main/images/screenshot.png)
 
 ## What's in it
 
-- **Six presets** for how the site is drawn (fieldnotes, minimal, editorial, cinematic, brutalist, terminal) and
-  **fourteen colour schemes**, any with any.
+- **Photo and video galleries** from a folder: a row of photos on the page that opens in a full-screen, swipeable
+  viewer with captions and places ([dialog-lightbox](https://github.com/maxfettinger/dialog-lightbox)).
+- **Trip maps**: a GeoJSON route on MapTiler's topographic map, each day in its own colour, with distance and
+  climbing for every day.
+- **Different looks and colour schemes**, from taped paper cards to a newspaper or a terminal. Any scheme goes with
+  any look, light or dark.
 
-  ![The six presets: fieldnotes, minimal, editorial, cinematic, brutalist and terminal, each a home page](https://raw.githubusercontent.com/maxfettinger/fieldnotes/main/images/presets.jpg)
-
-- **Trip maps** from a GeoJSON route on MapTiler's topographic map.
-- **Photo and video galleries** from a folder, opening in a swipeable viewer
-  ([dialog-lightbox](https://github.com/maxfettinger/dialog-lightbox)).
+  ![Six looks: fieldnotes, minimal, editorial, cinematic, brutalist and terminal, each a home page](https://raw.githubusercontent.com/maxfettinger/fieldnotes/main/images/presets.jpg)
 - **A home page** with your photo, a greeting, your profiles and a card for anything you like.
 - **Maths** with MathJax, **code** in your scheme's colours with a copy button, responsive images with captions.
 - **Your own presets, schemes, CSS and hooks**, without forking the theme.
