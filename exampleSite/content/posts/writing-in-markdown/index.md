@@ -1,40 +1,34 @@
 ---
-title: "Writing in Markdown"
+title: "Three days on the Stubai trail"
 date: 2026-10-05
-summary: "Everything a post can hold: headings, lists, a photo with a caption, a table, a quote and footnotes."
+summary: "A short hut tour above Neustift in the Stubai Alps: what we packed, how the days went and where we slept."
 ---
 
-Posts are Markdown files. This one is a page bundle, a folder with an `index.md` and a photo next to it, and it uses
-every element Markdown has, so you can see how Fieldnotes draws each.
+In July we took three days for the first part of the Stubai High Trail, from Neustift up to two huts and back down.
+It was short enough for a long weekend and steep enough to feel like more.
 
-## A photo with a caption
+## The huts
 
-A photo next to the post is linked by its name. Fieldnotes makes smaller copies for phones, and the text in quotes
-becomes the caption:
+The first night was at the Starkenburger Hütte, the second at the Franz-Senn-Hütte, where dinner went on long after
+the sun had set.
 
 ![Three stick figures at a long table in front of a wooden hut, raising mugs at sunset](hut.jpg "The second night, at the hut")
 
-## Lists
+## What we packed
 
-Three things to pack:
+Three things I wouldn't leave at home again:
 
-- a map, even with a phone
+- a paper map, even with a phone
 - more water than seems sensible
 - a rain jacket, whatever the forecast says
 
-And the order of a day:
+## How a day went
 
 1. leave before sunrise
 2. lunch on the pass
 3. reach the hut before the afternoon storms
 
-## A quote
-
-> The mountains are calling and I must go.
->
-> John Muir, in a letter to his sister, 1873
-
-## A table
+## The route
 
 | Day | From | To | Distance | Climbing |
 |---|---|---|---:|---:|
@@ -42,15 +36,15 @@ And the order of a day:
 | 2 | Starkenburger Hütte | Franz-Senn-Hütte | 14 km | 980 m |
 | 3 | Franz-Senn-Hütte | Neustift | 12 km | 420 m |
 
-Numbers line up on the right with `---:` in the separator row.
+The second day is the long one. The whole trail is on
+[OpenStreetMap](https://www.openstreetmap.org/) if you want to plan your own.[^hut]
 
-## Links and footnotes
-
-A link to [another post](/posts/maths-and-code/) works from any address the site lives at. A link to
-[another site](https://gohugo.io/) opens in a new tab. A footnote adds a detail without breaking the sentence.[^hut]
+> The mountains are calling and I must go.
+>
+> John Muir, in a letter to his sister, 1873
 
 ---
 
-The rule above is three dashes on a line of their own.
+Next summer, the rest of the trail. Until then, back to [the trapezoidal rule](/posts/maths-and-code/).
 
-[^hut]: Most huts in the Alps are open from June to September; book ahead in August.
+[^hut]: Most huts in the Alps are open from June to September. Book ahead in August.

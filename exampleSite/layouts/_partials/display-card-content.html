@@ -1,7 +1,11 @@
 {{- /* The example site's display card (displayCard in content/_index.md). The card is a hook: any HTML in a partial of
-       your own goes onto it. This one holds the style playground (_partials/playground.html). */ -}}
-<h2>Try the styles</h2>
-<p>A preset is how the site is drawn, a scheme its colours, each with a light and a dark version (the toggle at the
-   top); any scheme goes with any preset. Your choice stays in your browser while you click around. Fonts, backgrounds and a copy of the preset to
-   change are in the <a href="{{ "generator/" | relURL }}">theme generator</a>.</p>
+       your own goes onto it. This one says what the site is and holds the style playground (_partials/playground.html). */ -}}
+<h2>A Fieldnotes demo</h2>
+<p>This site shows Fieldnotes, a Hugo theme
+   for personal sites: posts, a trip with a map and photo galleries, maths and code. The theme is free and on
+   <a href="https://github.com/maxfettinger/fieldnotes">GitHub</a>, and the <a href="{{ "docs/" | relURL }}">docs</a>
+   show how to make a site like this one. <a href="{{ "about/" | relURL }}">More about this site</a>.</p>
+<h3>Try the styles</h3>
+<p>Pick a look and a colour scheme, then switch between light and dark with the toggle at the top. Your choice stays
+   while you click around. Fonts and backgrounds are in the <a href="{{ "generator/" | relURL }}">theme generator</a>.</p>
 {{ partial "playground.html" (dict "page" . "full" false) }}
